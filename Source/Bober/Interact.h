@@ -16,7 +16,7 @@ class UInteract : public UInterface
 /**
  * 
  */
-class LABAPLAYGROUND_API IInteract
+class BOBER_API IInteract
 {
 	GENERATED_BODY()
 public:
